@@ -2,7 +2,7 @@
 
 **Your composable digital asset manager.** Ingest, analyze, store and deliver your images, video and documents. One service for teams, apps and AI agents.
 
-[Website](https://www.picsha.ai) · [Documentation](https://www.picsha.ai/docs)
+[Website](https://www.picsha.ai/?utm_source=github&utm_medium=readme&utm_campaign=org-profile) · [Documentation](https://www.picsha.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile)
 
 ## Build with Picsha
 
@@ -25,7 +25,7 @@ for asset in results.assets:
     print(asset.generate_url(width=512, format="webp"))
 ```
 
-The same API is available over plain REST from any language. See the [documentation](https://www.picsha.ai/docs) for the full reference.
+The same API is available over plain REST from any language. See the [documentation](https://www.picsha.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile) for the full reference.
 
 ## License
 
